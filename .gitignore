@@ -1,0 +1,39 @@
+.env
+*.log
+revoked.json
+sticky_data.json
+daily_offer.json
+jarvis_admins.json
+lavalink/Lavalink.jar
+lavalink/logs/
+plugins/
+__pycache__/
+lavalink/Lavalink.jar
+.claude/
+vm-config.txt
+vault.key
+
+# flag di 'neo pulisci comandi': stato locale, non versionato
+no_slash.flag
+neo_off.flag
+
+# Sessione salvata: non deve stare nel repo
+cookies.txt
+kk.txy
+.sv_ubi_profile/
+
+# Token OAuth dei membri verificati: restano solo sulla VM
+verified_members.json
+verified_members.json.tmp
+verify_config.json
+verify_config.json.tmp
+# Ordini dello shop: restano solo sulla VM
+orders.json
+orders.json.tmp
+profilo_server.json
+welcome_attivo.json
+drop_sniper.json
+
+# Bot musica sul PC: token e ambiente restano in locale
+.env.musica
+venv-musica/

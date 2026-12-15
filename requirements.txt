@@ -1,0 +1,14 @@
+discord.py[voice]>=2.7,<3
+PyNaCl
+wavelink>=3.5,<4
+yt-dlp[default]
+aiohttp
+python-dotenv
+requests
+colorama
+tls-client
+certifi
+Pillow
+qrcode
+playwright==1.60.0
+playwright-stealth
